@@ -160,7 +160,7 @@
  */
 
 #define PITCH_SINGLE_PID_LOOP	// define to enable single PID loop instead of cascade PID for pitch
-#define PITCH_MOTOR_TYPE		TYPE_DM4310_DJI_MODE
+#define PITCH_MOTOR_TYPE		TYPE_GM6020
 
 #if PITCH_MOTOR_TYPE != TYPE_DM4310_MIT
 #ifndef PITCH_SINGLE_PID_LOOP
@@ -254,13 +254,13 @@
 #define FEEDER_MOTOR_ID		3
 
 #define PITCH_MOTOR_CAN		&hcan1
-#define PITCH_MOTOR_ID 		0x1
+#define PITCH_MOTOR_ID 		1
 #if PITCH_MOTOR_TYPE == TYPE_DM4310_MIT
 #define DM_PITCH_MOTOR_ID	0x91 // for DM receiving can ID
 #endif
 
 #define YAW_MOTOR_CAN		&hcan1
-#define YAW_MOTOR_ID 		5
+#define YAW_MOTOR_ID 		4
 
 /*********************** OTHERS ***********************/
 #define CONTROL_DELAY 		5
